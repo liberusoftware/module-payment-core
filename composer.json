@@ -1,6 +1,7 @@
 {
   "name": "liberusoftware/payment-core",
   "description": "Provider-neutral merchant payment orchestration, gateway registry, idempotency, webhook inbox, and reconciliation core.",
+  "version": "1.1.2",
   "type": "liberu-module",
   "license": "MIT",
   "require": {
@@ -24,5 +25,22 @@
         "Liberu\\Payment\\Core\\PaymentCoreServiceProvider"
       ]
     }
+  },
+  "require-dev": {
+    "liberusoftware/package-testbench": "^1.7",
+    "pestphp/pest": "^5.3.3"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "scripts": {
+    "test": "pest"
   }
 }
