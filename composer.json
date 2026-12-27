@@ -19,11 +19,6 @@
   "extra": {
     "liberu": {
       "name": "payment-core"
-    },
-    "laravel": {
-      "providers": [
-        "Liberu\\Payment\\Core\\PaymentCoreServiceProvider"
-      ]
     }
   },
   "require-dev": {
