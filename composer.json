@@ -1,6 +1,6 @@
 {
   "name": "liberusoftware/payment-core",
-  "description": "Provider-neutral merchant payment orchestration, gateway registry, idempotency, webhook inbox, and reconciliation core.",
+  "description": "Provider-neutral gateway registry and capability-checked orchestration across registered payment adapters.",
   "version": "1.1.2",
   "type": "liberu-module",
   "license": "MIT",
